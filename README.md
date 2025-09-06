@@ -24,3 +24,32 @@ Install packages with:
 ```r
 install.packages(c("ggplot2", "dplyr", "Rmisc", "forcats", "tidyverse", 
                    "visreg", "car", "emmeans", "multcomp", "multcompView", "ggeffects"))
+
+Usage
+
+Clone the repository:
+
+git clone https://github.com/Coles-DW/Broccolini-Phenotype-Analysis.git
+
+
+Update the working directory in phenotype_analysis.R to your local path.
+
+Place your CSV files into the data/ folder.
+
+Run the R script to generate plots, linear models, ANOVA, and pairwise comparisons.
+
+Outputs
+
+Bar plots of disease scores or biomass
+
+Linear model summaries
+
+ANOVA results
+
+Estimated marginal means and pairwise comparisons
+
+R workspace file phenotype_analysis.RData
+
+License
+
+This project is licensed under the MIT License.
